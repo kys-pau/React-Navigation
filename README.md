@@ -54,13 +54,19 @@ npm run web
 \`\`\`
 
 ## Screenshots
-[Add screenshots of your running app here]
+<img width="393" height="894" alt="image" src="https://github.com/user-attachments/assets/a88674ef-8d36-4589-b898-000b45b061c4" />
+<img width="407" height="909" alt="image" src="https://github.com/user-attachments/assets/05777705-503e-4083-b867-850d98652cd6" />
+
 
 ## Challenges Faced
 [Describe any challenges you encountered and how you resolved them]
 
+I found it hard to install Android Studio. I resolved it by using GitHub Copilot for guidance and also getting help from my seatmates.
+
 ## Learning Outcomes
 [Describe what you learned from this lab activity]
+
+I learned how to utilize Android Studio, including understanding its interface and how to use it for basic app development tasks.
 
 ## References
 - [React Navigation Documentation](https://reactnavigation.org/)
